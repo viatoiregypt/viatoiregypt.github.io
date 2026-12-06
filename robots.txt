@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://viatouregypt.github.io/sitemap.xml
+Sitemap: https://viatoiregypt.github.io/sitemap.xml
