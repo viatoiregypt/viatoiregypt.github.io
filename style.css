@@ -492,3 +492,8 @@ img { max-width: 100%; }
 
 .via-pay-note{margin:10px 0 0;font-size:13.5px;line-height:1.45;color:#5c5347;background:#f3ece0;border-left:3px solid #c8a35a;border-radius:6px;padding:9px 11px}
 .via-pay-note-dark{background:#fffdf8;color:#3d362c;border-left-color:#c8a35a;max-width:520px;margin:14px auto 0;font-size:14px;padding:11px 13px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+
+.via-price-group{margin-top:12px;padding-top:12px;border-top:1px solid rgba(0,0,0,.10)}
+.via-price-group:first-of-type{margin-top:4px;padding-top:0;border-top:0}
+.via-price-group-label{margin:0 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#124a52}
+.via-price-group .via-price+.via-price{margin-top:2px}
