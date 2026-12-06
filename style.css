@@ -489,3 +489,6 @@ img { max-width: 100%; }
 .site-credits { margin: 14px 0 0; font-size: 11px; line-height: 1.6; color: rgba(30, 45, 50, 0.55); max-width: 900px; }
 .via-main-wrap { position: relative; }
 .via-main-wrap .via-from { left: 10px; right: auto; bottom: 10px; }
+
+.via-pay-note{margin:10px 0 0;font-size:13.5px;line-height:1.45;color:#5c5347;background:#f3ece0;border-left:3px solid #c8a35a;border-radius:6px;padding:9px 11px}
+.via-pay-note-dark{background:rgba(255,255,255,.10);color:#f4efe6;border-left-color:#e0b968;max-width:520px;margin:12px auto 0}
