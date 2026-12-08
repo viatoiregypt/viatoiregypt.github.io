@@ -413,6 +413,7 @@ body { background: var(--ds-page); }
 .via-bar-text { display: flex; flex-direction: column; line-height: 1.25; }
 .via-bar-text strong { font-size: 13.5px; }
 .via-bar-text span { font-size: 11.5px; color: rgba(255, 255, 255, 0.72); }
+.via-bar-actions { display: flex; align-items: center; gap: 8px; }
 
 @media (min-width: 520px) {
     .via-hero-actions { flex-direction: row; flex-wrap: wrap; }
