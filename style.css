@@ -483,6 +483,7 @@ img { max-width: 100%; }
 .via-shot-main { height: 200px; }
 .via-shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
 .via-shot-pair .via-shot { height: 96px; }
+.via-shot-pair .via-shot-wide { grid-column: 1 / -1; }
 @media (min-width: 640px) {
   .via-shot-main { height: 230px; }
   .via-shot-pair .via-shot { height: 110px; }
