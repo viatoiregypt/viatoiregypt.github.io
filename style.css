@@ -499,3 +499,10 @@ img { max-width: 100%; }
 .via-price-group:first-of-type{margin-top:4px;padding-top:0;border-top:0}
 .via-price-group-label{margin:0 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#124a52}
 .via-price-group .via-price+.via-price{margin-top:2px}
+
+/* per-tour pages */
+.tour-detail { margin-top: 18px; }
+.tour-page .via-shot-pair .via-shot { height: 200px; }
+@media (min-width: 640px) {
+  .tour-page .via-shot-pair .via-shot { height: 280px; }
+}
