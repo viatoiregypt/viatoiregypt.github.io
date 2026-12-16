@@ -500,9 +500,9 @@ img { max-width: 100%; }
 .via-price-group-label{margin:0 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#124a52}
 .via-price-group .via-price+.via-price{margin-top:2px}
 
-/* per-tour pages */
-.tour-detail { margin-top: 18px; }
-.tour-page .via-shot-pair .via-shot { height: 200px; }
+/* per-tour pages: a card that is the whole page, not one of the grid cards */
+.site-page > section > .via-card { margin-top: 18px; }
+.via-gallery:not(:has(.via-main-wrap)) .via-shot-pair .via-shot { height: 200px; }
 @media (min-width: 640px) {
-  .tour-page .via-shot-pair .via-shot { height: 280px; }
+  .via-gallery:not(:has(.via-main-wrap)) .via-shot-pair .via-shot { height: 280px; }
 }
